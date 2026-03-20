@@ -214,6 +214,10 @@ required-features = ["3d", "default-collider", "diagnostic_ui"]
 name = "debugdump_3d"
 required-features = ["3d", "debug-plugin"]
 
+[[example]]
+name = "ragdoll_3d"
+required-features = ["3d"]
+
 [[bench]]
 name = "velocity_projection"
 required-features = ["3d", "default-collider", "test"]
